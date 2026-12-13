@@ -1,0 +1,52 @@
+:root{--bg:#0a0e13;--panel:#10161f;--panel2:#151d29;--line:#223041;--ink:#e9eff6;--mut:#94a5b8;
+--acc:#e8b34b;--grn:#4cc38a;--red:#e06c5b;--blu:#5aa9e6}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 420px at 50% -120px,#16233a 0,var(--bg) 60%);color:var(--ink);
+font:14px/1.45 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--blu);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1420px;margin:0 auto;padding:18px 22px 40px}
+header.top{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+h1{font-size:27px;margin:0;letter-spacing:.2px}h1 .gold{color:var(--acc)}
+.sub{color:var(--mut);font-size:13px}
+nav.tabs{margin-left:auto;display:flex;gap:8px}
+nav.tabs button{background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+border-radius:8px;padding:7px 14px;cursor:pointer;font-size:13px}
+nav.tabs button.on{border-color:var(--acc);color:var(--acc)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:16px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card .k{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.card .v{font-size:22px;font-weight:650;margin-top:2px}
+.card .v .gold{color:var(--acc)}
+.card .d{color:var(--mut);font-size:12px;margin-top:2px}
+.integrity{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--grn);
+border-radius:10px;padding:10px 14px;color:var(--mut);font-size:13px;margin-bottom:14px}
+.integrity b{color:var(--ink)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 12px}
+.controls input,.controls select{background:var(--panel2);color:var(--ink);border:1px solid var(--line);
+border-radius:8px;padding:7px 10px;font-size:13px}
+.controls label{color:var(--mut);font-size:13px;display:flex;gap:6px;align-items:center}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;user-select:none;background:var(--panel2)}
+td.l,th.l{text-align:left}
+tr.row{cursor:pointer}tr.row:hover td{background:#182130}
+tr.top td{background:#141b26}
+.name{font-weight:600}.cat{color:var(--mut);font-size:12px}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:650}
+.b-farm{background:#123324;color:var(--grn)}.b-watch{background:#2e2a16;color:var(--acc)}.b-skip{background:#2c1a17;color:var(--red)}
+.wl{color:var(--acc);font-size:11px;border:1px solid #4a3d1c;border-radius:99px;padding:0 6px;margin-left:6px}
+.whisker{position:relative;height:8px;background:#1c2531;border-radius:4px;min-width:90px}
+.whisker i{position:absolute;top:0;height:8px;background:var(--blu);opacity:.55;border-radius:4px}
+.whisker b{position:absolute;top:-2px;width:3px;height:12px;background:var(--acc);border-radius:2px}
+.oddsbar{position:relative;height:6px;background:#1c2531;border-radius:3px;min-width:64px;margin-top:3px}
+.oddsbar i{position:absolute;left:0;top:0;height:6px;background:var(--grn);border-radius:3px}
+.pos{color:var(--grn)}.neg{color:var(--red)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+h2{font-size:19px;margin:18px 0 8px}h3{font-size:15px;margin:16px 0 6px;color:var(--acc)}
+p,li{color:#c9d4df}.small{color:var(--mut);font-size:12.5px}
+ol.steps li{margin:8px 0}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.foot{color:var(--mut);font-size:12px;margin-top:22px;border-top:1px solid var(--line);padding-top:10px}
+svg.chart{width:100%;height:auto;display:block}
+.driver{display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.driver:last-child{border-bottom:none}
+@media(max-width:900px){.strip{grid-template-columns:repeat(2,1fr)}.grid2,.kv{grid-template-columns:1fr}}
